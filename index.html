@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff8e9"><title>For Supru ♡</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="grain"></div><span class="corner c1">✿</span><span class="corner c2">✿</span>
+<main>
+<section class="gate card" id="gate">
+  <div class="flower-icon">🌻</div><p class="eyebrow">A LITTLE SECRET GARDEN</p>
+  <h1>Before you come in<span>…</span></h1>
+  <p class="muted">There’s a tiny question waiting just for you.</p>
+  <form id="gateForm">
+    <label for="nickname">What does Swarmu call you?</label>
+    <input id="nickname" placeholder="Your special name…" autocomplete="off" required>
+    <button>Come inside <b>♡</b></button><p class="error" id="gateError"></p>
+  </form>
+  <div class="flower-row">✿　✽　🌼　✽　✿</div>
+</section>
+
+<div id="mainPage" class="hidden">
+<header class="hero">
+  <p class="eyebrow">A SMALL CORNER OF THE INTERNET</p>
+  <h1>For <em>Supriya</em></h1>
+  <p class="muted">a little collection of lovely little moments</p>
+  <div class="divider">—　🌻　—</div>
+</header>
+<section class="note card">
+  <p class="eyebrow">DEAR SUPRU,</p>
+  <p class="note-copy">Some people make ordinary days feel a little softer.<br>This little page is a reminder that you’re one of them.</p>
+  <span class="heart">♡</span>
+</section>
+<section class="gallery-section">
+  <p class="eyebrow center">LITTLE MOMENTS, KEPT CLOSE</p>
+  <h2 class="center">Pretty little <em>memories</em></h2>
+  <div class="gallery">
+    {% for photo in photos %}
+      <figure class="polaroid">
+        <img src="{{ photo }}" alt="A photo of Supru" loading="lazy">
+        <figcaption>{% if loop.index == 5 %}a bouquet, but make it you{% elif loop.index == 3 %}those eyes ✿{% elif loop.index == 4 %}goofy is cute too{% else %}a lovely little moment ♡{% endif %}</figcaption>
+      </figure>
+    {% endfor %}
+  </div>
+</section>
+<section class="quiz card" id="quiz">
+  <div class="flower-icon">🌼</div><p class="eyebrow">ONE LAST LITTLE QUESTION</p>
+  <h2>What’s Supru’s<br><em>favourite flower?</em></h2>
+  <form id="flowerForm">
+    <input id="flowerAnswer" placeholder="It’s a flower…" autocomplete="off" required>
+    <button>Submit <b>♡</b></button><p class="error" id="flowerError"></p>
+  </form>
+</section>
+<section class="reveal hidden" id="reveal">
+  <div class="eyebrow">YOU GOT IT, SUNSHINE</div>
+  <h2>Keep blooming,<br><em>Supru.</em></h2>
+  <svg class="sunflower" viewBox="0 0 300 300" role="img" aria-label="A golden sunflower">
+    <defs><radialGradient id="petal"><stop stop-color="#fff3ad"/><stop offset="1" stop-color="#e7a52f"/></radialGradient><radialGradient id="seed"><stop stop-color="#8b6134"/><stop offset="1" stop-color="#422d20"/></radialGradient></defs>
+    <g transform="translate(150 145)" fill="url(#petal)" stroke="#dda03b" stroke-width="1.5">
+      <ellipse cy="-83" rx="22" ry="57"/><ellipse cy="-83" rx="22" ry="57" transform="rotate(30)"/><ellipse cy="-83" rx="22" ry="57" transform="rotate(60)"/><ellipse cy="-83" rx="22" ry="57" transform="rotate(90)"/><ellipse cy="-83" rx="22" ry="57" transform="rotate(120)"/><ellipse cy="-83" rx="22" ry="57" transform="rotate(150)"/><ellipse cy="-83" rx="22" ry="57" transform="rotate(180)"/><ellipse cy="-83" rx="22" ry="57" transform="rotate(210)"/><ellipse cy="-83" rx="22" ry="57" transform="rotate(240)"/><ellipse cy="-83" rx="22" ry="57" transform="rotate(270)"/><ellipse cy="-83" rx="22" ry="57" transform="rotate(300)"/><ellipse cy="-83" rx="22" ry="57" transform="rotate(330)"/>
+      <circle r="52" fill="url(#seed)" stroke="#573b25" stroke-width="3"/>
+    </g>
+  </svg>
+  <div class="brace">FOR SUPRU</div>
+  <p class="reveal-copy">May your days be warm, golden<br>and full of little reasons to smile.</p>
+  <div class="flower-row">✿　✽　🌼　✽　✿</div>
+</section>
+</div>
+<footer>made with a little sunshine <span>♡</span></footer>
+</main>
+<script src="/static/script.js"></script>
+</body></html>
